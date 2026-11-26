@@ -1,6 +1,7 @@
 # 电商图片批量处理工具
 https://content-commerce-image-workflow-vptzmfutiveezzqr6u93wm.streamlit.app/
-![Uploading image.png…]()
+<img width="2749" height="978" alt="image" src="https://github.com/user-attachments/assets/d107758a-aaec-4697-bfa0-7c6d3a92534e" />
+
 
 一个面向内容电商运营场景的图片批处理项目，也是用于展示产品设计与工程实现的作品集项目。它将旧版 Coze 图片处理 Agent 改造成可独立调用的 Python 工作流，并规划通过 Streamlit 提供上传、处理和下载入口。
 
